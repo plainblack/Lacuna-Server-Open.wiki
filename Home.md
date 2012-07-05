@@ -1,0 +1,1 @@
+Welcome to the Lacuna-Server-Open wiki!

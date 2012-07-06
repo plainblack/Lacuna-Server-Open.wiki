@@ -45,6 +45,13 @@ You now need to issue a pull request to plainblack/Lacuna-Server-Open, see https
 
 Congratulations, you have now submitted your first bug patch!
 
+### Helping to test and fix a new release.
+
+All development on Lacuna-Server-Open takes place on the infinite **develop** branch. This branch is never closed and just tracks alongside master. When **develop** has reached a point where everything for the next release has been done then a branch is taken off it to produce a release-branch, e.g. **rel-3.0859**. From this point, no new features will be added to the release branch, only bug fixes will be done.
+
+To help to test and fix bugs on this branch you need to ensure that your forked github has fetched the latest changes from plainblack/Lacuna-Server-Open and you can start working on the release branch.
+
+When you have made changes on your copy of the release branch you should issue a pull request. In this case however ensure that your pull request is being **base**d on 
 
 
 

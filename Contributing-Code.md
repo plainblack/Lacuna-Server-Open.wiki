@@ -1,0 +1,19 @@
+We welcome contributions from anyone who wants to make Lacuna Expanse a better game for the whole community. Contributions can be as simple as correcting spelling mistakes in messages or as complicated as adding whole new game play features. All we ask is that you follow a few simple guidelines to make it easy for us to accept your changes.
+
+If you want to contribute code to the Lacuna-Server-Open (ls-open) repository, these are the steps that you will need to follow.
+
+1. Create your own fork of ls-open, preferably on github
+2. Clone your repository to your local machine (where you will make the changes, and of course create tests for your code)
+3. Commit your changes and push them to your github repository.
+4. Issue a pull request to us to review and accept your changes.
+
+That's fairly straightforward, but the devil is in the detail as they say!
+
+To make is easier to understand, I will follow through a few simple scenarios with step by step instructions.
+
+1. Fixing a bug
+2. Helping to test and fix a new release
+3. Creating a big new game feature.
+
+## Fixing a bug
+First of all we should only be fixing bugs in the production version of ls-open that have a corresponding Issue raised. This is so that we can link the code changes back to a bug request. So, if you find a bug that does not have an issue raised, please raise one at 

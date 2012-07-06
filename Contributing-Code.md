@@ -43,7 +43,7 @@ Carry out your changes, commit them as normal on your local repository and push 
 
 You now need to issue a pull request to plainblack/Lacuna-Server-Open, see https://help.github.com/articles/using-pull-requests for details. Note, for bug fixes you 'base' the pull request from 'master' so there should be no need to change any of the default values. If it is *not* based on master then click the **change commits** button.
 
-
+Congratulations, you have now submitted your first bug patch!
 
 
 

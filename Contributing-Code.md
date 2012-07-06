@@ -9,24 +9,31 @@ If you want to contribute code to the Lacuna-Server-Open (ls-open) repository, t
 
 That's fairly straightforward, but the devil is in the detail as they say!
 
-## Fork the Lacuna-Server-Open repository (steps 1,2,3)
+## Fork the Lacuna-Server-Open repository (steps 1,2)
 This process is described at https://help.github.com/articles/fork-a-repo
 Please do this, and be sure you are familiar with how to clone it, make local changes, push them to your forked repository.
 You might also want to refer to some general git documents such as:-
-https://help.github.com/articles/set-up-git
-http://www.vogella.com/articles/Git/article.html
 
+* https://help.github.com/articles/set-up-git
+* http://www.vogella.com/articles/Git/article.html
 
+## Making changes and issuing pull requests (steps 3,4)
 
-To make is easier to understand, I will follow through a few simple scenarios with step by step instructions.
+To make this easier to understand, I will follow through a few simple scenarios with step by step instructions.
 
 1. Fixing a bug
 2. Helping to test and fix a new release
 3. Creating a big new game feature.
 
-
-## Fixing a bug
+### Fixing a bug
 First of all we should only be fixing bugs in the production version of ls-open that have a corresponding Issue raised. This is so that we can link the code changes back to a bug request. So, if you find a bug that does not have an issue raised, please raise one at https://github.com/plainblack/Lacuna-Server-Open/issues
 
 Please read the guidelines on how to submit a bug (TO BE DEFINED).
+
+You should make sure that your forked repository is up-to-date with respect to the plainblack one. To do this refer to the document at https://help.github.com/articles/fork-a-repo, specifically the 'Pull in upstream changes'. If you don't do this, and you are using an old copy of the code, then your code may be rejected because it cannot be merged.
+
+For bug fixes you should create a new branch off master and name the branch based on it's bug r
+
+
+
 

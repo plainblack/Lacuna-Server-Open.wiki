@@ -32,7 +32,18 @@ Please read the guidelines on how to submit a bug (TO BE DEFINED).
 
 You should make sure that your forked repository is up-to-date with respect to the plainblack one. To do this refer to the document at https://help.github.com/articles/fork-a-repo, specifically the 'Pull in upstream changes'. If you don't do this, and you are using an old copy of the code, then your code may be rejected because it cannot be merged.
 
-For bug fixes you should create a new branch off master and name the branch based on it's bug r
+For bug fixes you should create a new branch off master and name the branch based on it's bug number together with a few words to help identify it. e.g. bug_2_missing_plans
+
+    $ checkout master
+    $ checkout -b bug_2_missing_plans
+
+Carry out your changes, commit them as normal on your local repository and push them to your github repository
+
+    $ git push origin bug_2_missing_plans
+
+You now need to issue a pull request to plainblack/Lacuna-Server-Open, see https://help.github.com/articles/using-pull-requests for details. Note, for bug fixes you 'base' the pull request from 'master' so there should be no need to change any of the default values. If it is *not* based on master then click the **change commits** button.
+
+
 
 
 

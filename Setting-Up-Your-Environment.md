@@ -14,7 +14,7 @@ However, my personal preference is to be explicit about the remote origin name, 
 
 Then rather than issuing *git fetch origin master* I would do *git fetch my master* and know clearly that I am fetching from *my* repository.
 
-Then, if I want to add the plainblack remote as well (for pull requests) I could add.
+Then, if I want to add the plainblack remote as well (so I can update my repository from it) I could add.
 
     git clone -o pb-ls-open git@github.com:plainblack/Lacuna-Server-Open.git
 
@@ -32,6 +32,7 @@ If you already have an *origin* and want to change it, you can add another remot
 
 If you have done this correctly then you should have the following
 
+    $ git remote -v
     my-ls-open  git@github.com:myaccount/Lacuna-Server-Open.git (fetch)
     my-ls-open  git@github.com:myaccount/Lacuna-Server-Open.git (push)
     pb-ls-open  git@github.com:plainblack/Lacuna-Server-Open.git (fetch)

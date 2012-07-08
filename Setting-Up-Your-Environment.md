@@ -25,3 +25,5 @@ Most people will only have read-only access to the plainblack repository so ther
 In this case, if you do accidentally try to push to the plainblack/Lacuna-Server-Open repository, it will result in a fatal message.
 
 If you already have an *origin* and want to change it, you can add another remote as described above, then remove the *origin* remote.
+
+    git remote rm origin

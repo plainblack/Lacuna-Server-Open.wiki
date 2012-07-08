@@ -1,1 +1,2 @@
-Welcome to the Lacuna-Server-Open wiki!
+  * [contributing code](https://github.com/plainblack/Lacuna-Server-Open/wiki/Contributing-Code)
+

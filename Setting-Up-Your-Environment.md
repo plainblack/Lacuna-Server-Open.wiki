@@ -12,7 +12,7 @@ However, my personal preference is to be explicit about the remote origin name, 
 
     git clone -o my-ls-open git@github.com:myaccount/Lacuna-Server-Open.git
 
-Then rather than issuing *git fetch origin master* I would do *git fetch my master* and know clearly that I am fetching from *my* repository.
+Then rather than issuing *git fetch origin master* I would do *git fetch my-ls-open master* and know clearly that I am fetching from *my* repository.
 
 Then, if I want to add the plainblack remote as well (so I can update my repository from it) I could add.
 

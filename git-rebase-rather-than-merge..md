@@ -20,6 +20,45 @@ If I now submit a pull request from my repository, and if that request is manage
          \      /
           C---/      my-ls-open/develop
 
+However it is messy even for the most simple approach. Take the following example where there was no change to pb-ls-open after I did my pull and change.
+
+    A---B            pb-ls-open/develop
+         \
+          C          my-ls-open/develop
+
+When my change **C** is sent to pb-ls-open as a pull request. If the github button is used to automatically merge the pull request we get the following.
+
+    A---B---D        pb-ls-open/develop
+         \ /     
+          C          my-ls-open/develop
+
+This is because the github merge pull request always does a merge, never a fast-forward even when it could do so.
+
+### rule 1. Never use github to merge a pull request ###
+
+Rather than use github, carry out the merges in a dedicated local clone and do the pull requests manually.
+
+### rule 2. Always use fast-forward where possible. ###
+
+Get into the habit of using --ff-only when doing a pull request.
+
+When you are pulling from your own github repository to your local repository, then all merge pulls should be fast-forward (since no-one else will be pushing to your 'private' github repository).
+
+    $ git pull --ff-only my-ls-open develop
+
+When you are merging locally (for example when merging from master to develop)
+
+    $ git checkout develop
+    $ git merge --ff-only master
+
+Most of the time you should be able to do a fast-forward.
+
+### rule 3. If you can't do a fast-forward, do a rebase ###
+
+This is a little contentious. The reason is, you should never do a rebase to a public repository which someone else may have forked or cloned. This is because a rebase will rewrite the history of the commits, which if they subsequently do a pull, they will get in a mess.
+
+However, if you are only doing a rebase on a local repository then it is fine. A little more risky is if you rebase your 'public' fork of pb-ls-open since there is a chance that someone forked from your fork! However I will assume for the purpose of this that you are the only person using your github repository. If everyone forks directly from pb-ls-open then this problem is mitigated.
+
 
 
 I would like to propose a different approach which has the advantage of keeping a linear history and a much less cluttered network graph, at the cost of a little extra work and care whilst managing pull requests.

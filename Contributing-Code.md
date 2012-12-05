@@ -34,8 +34,8 @@ You should make sure that your forked repository is up-to-date with respect to t
 
 For bug fixes you should create a new branch off master and name the branch based on it's bug number together with a few words to help identify it. e.g. bug_2_missing_plans
 
-    $ checkout master
-    $ checkout -b bug_2_missing_plans
+    $ git checkout master
+    $ git checkout -b bug_2_missing_plans
 
 Carry out your changes, commit them as normal on your local repository and push them to your github repository
 
@@ -51,7 +51,33 @@ All development on Lacuna-Server-Open takes place on the infinite **develop** br
 
 To help to test and fix bugs on this branch you need to ensure that your forked github has fetched the latest changes from plainblack/Lacuna-Server-Open and you can start working on the release branch.
 
-When you have made changes on your copy of the release branch you should issue a pull request. In this case however ensure that your pull request is being **base**d on 
+When you have made changes on your copy of the release branch you should issue a pull request. In this case however ensure that your pull request is being **base**d on your **develop** branch.
+
+### Creating a big new game feature ###
+
+A big new game feature may take some time to develop. Probably spanning several releases. For this reason it should not be carried out on the **develop** branch, since this would prevent interim releases. You should make a new **feature** branch.
+
+You can also make **feature** branches for smaller pieces of work, as you see fit.
+
+To create a **feature** branch you should checkout the latest **master** branch and branch off from there. e.g.
+
+    $ git checkout -b big_game_feature
+
+For an example of this have a look at the **fleet-action** branch, which spanned several months.
+
+You should continue to develop your code, and test it, whilst on your big_game_feature branch.
+
+Periodically (most likely after a new release of the code to master) you should pull the latest changes down into your master branch and do a merge from master into your big_game_feature branch.
+
+    $ git checkout master
+    $ git pull pb-ls-open master
+    $ git checkout big_game_feature
+    $ git merge master
+    $ git push my-ls-open big_game_feature
+
+When your big game feature is completed and tested you should issue a pull request for your code. An administrator will then pull down your code, review it and, if acceptable, merge it with the current develop branch.
+
+
 
 
 

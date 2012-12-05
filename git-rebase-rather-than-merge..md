@@ -86,5 +86,74 @@ This should result in the following...
 
 History has been added linearly and the changes are attributed to the person who carried out the change.
 
+### Instructions for admins if a fast-forward cannot be done. ###
 
+In the following example.
+
+    A---B---D        pb-ls-open/develop
+         \
+          C          xx-ls-open/develop
+
+xx-ls-open carried out change **C** but before they could issue the pull request pb-ls-open was updated with **D**
+
+This should be obvious by looking at the Network graph, either by the developer or the admin.
+
+However, if the admin carries out the normal procedure as follows.
+
+    $ git checkout develop
+    $ git pull --ff-only pb-ls-open develop
+    $ git pull --ff-only xx-ls-open develop        (note 3)
+
+(note 3) this pull request will fail with an error something like this:-
+
+    fatal: Not possible to fast forward, aborting.
+
+The best thing to do in this circumstance is to request that the developer does a rebase of their changes **C** on top of **D** and resubmit the request. They will then redo the pull request as follows.
+
+    A---B---D        pb-ls-open/develop
+             \
+              C'     xx-ls-open/develop
+
+note. C' and C will have different commit codes, since C' has been rebased on top of D.
+
+When this pull request is merged we will have
+
+    A---B---D---C'  pb-ls-open/develop (and) xx-ls-open/develop
+
+### Instructions on how to rebase your changes ###
+
+It is likely you will have a github repository xx-ls-open and a local clone of it.
+
+The repositories will currently look like.
+
+    A---B---D        pb-ls-open/develop
+         \
+          C          xx-ls-open/develop
+
+In your local clone do the following.
+
+    $ git checkout develop
+    $ git pull --ff-only xx-ls-open develop    (probably not necessary)
+    $ git pull --rebase pb-ls-open develop     (note 4)
+
+(note 4) git recognises that this is doing a rebase of your change but it does not affect your local develop branch. Instead it throws you out onto a (no-branch) branch.
+
+Your local repository should now look like the following.
+
+    A---B---C        develop
+         \
+          D---C'     (no-branch)
+
+What you need to do is to delete both your local **develop** branch, and it's partner on your github account, then rename your (no-branch) as the new **develop**
+
+    $ git branch -d develop           (this deletes the local develop branch)
+    $ git push xx-ls-open :develop    (this deletes the remote develop branch)
+    $ git checkout -b develop         (this creates a new local develop branch)
+    $ git push xx-ls-open develop     (this creates a new remote develop branch)
+
+Your repository should now look like
+
+    A---B---D---C'  xx-ls-open/develop
+
+When you now resubmit a pull request to pb-ls-open, (assuming no further updates to it) it should be possible to do a clean fast-forward merge.
 

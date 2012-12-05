@@ -59,9 +59,32 @@ This is a little contentious. The reason is, you should never do a rebase to a p
 
 However, if you are only doing a rebase on a local repository then it is fine. A little more risky is if you rebase your 'public' fork of pb-ls-open since there is a chance that someone forked from your fork! However I will assume for the purpose of this that you are the only person using your github repository. If everyone forks directly from pb-ls-open then this problem is mitigated.
 
+### Instructions for admins handling a pull request.
+
+Take the example as follows.
+
+    A---B            pb-ls-open/develop
+         \
+          C          xx-ls-open/develop
+
+A pull request is made to merge xx-ls-open/develop into pb-ls-open/develop.
+
+Create a repository on your laptop with read-write access to the remote pb-ls-open/develop and read access to xx-ls-open/develop. This will be dedicated to **only** managing pull requests.
+
+    $ git checkout develop
+    $ git pull --ff-only pb-ls-open develop        (note 1)
+    $ git pull --ff-only xx-ls-open develop        (note 2)
+    $ git push pb-ls-open develop
+
+(note 1) a fast-forward from the pb-ls-open repository should always be possible since you should not be using this repository for development.
+
+(note 2) this will always work, **provided** that all the changes on xx-ls-open are based on the current HEAD of pb-ls-open
+
+This should result in the following...
+
+    A---B---C        pb-ls-open/develop (and) xx-ls-open/develop
+
+History has been added linearly and the changes are attributed to the person who carried out the change.
 
 
-I would like to propose a different approach which has the advantage of keeping a linear history and a much less cluttered network graph, at the cost of a little extra work and care whilst managing pull requests.
-
-I will assume you have a development environment set up with your own repository on github (my-ls-open) which is a fork from the plainblack/Lacuna-Server-Open repository (pb-ls-open).
 

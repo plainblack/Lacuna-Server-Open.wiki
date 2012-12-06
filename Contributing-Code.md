@@ -67,17 +67,26 @@ For an example of this have a look at the **fleet-action** branch, which spanned
 
 You should continue to develop your code, and test it, whilst on your big_game_feature branch.
 
-Periodically (most likely after a new release of the code to master) you should pull the latest changes down into your master branch and do a merge from master into your big_game_feature branch.
+As you develop your code you will want to make sure that it still works with the latest released version of Lacuna-Server. To do this you will either merge from master or (preferably) rebase your code on top of master after each release.
+
+If you are the only person developing this major new feature then you should periodically rebase your code on top of the current master branch. Rebasing works well because it creates a linear history which will be very easy to merge with the open-source repository once your feature is complete. The downside to rebasing is if you are collaborating with someone else and using a shared public (or semi public) repository.
+
+If you plan on working on a major feature with someone else, then please contact an administrator to discuss it. Instructions on how to proceed will need more careful consideration than can be documented here.
+
+So, we will assume that you are developing your new feature on your laptop with a clone of the open-source repository (pb-ls-open).
+ 
+    $ git clone git@github.com:plainblack/Lacuna-Server-Open.git --origin pb-ls-open
+    $ cd Lacuna-Server-Open
+    $ git checkout master
+    $ git checkout -b my-new-feature
+
+You can now work on you new feature, test it locally, commit your changes.
+
+Assuming there is a new release of Lacuna-Server-Open while you are developing your code, you need to ensure that your code continues to work. For this you need to bring down the changes and apply them to your feature branch.
 
     $ git checkout master
-    $ git pull pb-ls-open master
-    $ git checkout big_game_feature
-    $ git merge master
-    $ git push my-ls-open big_game_feature
+    $ git pull --ff-only pb-ls-open master
+    $ git rebase master.
 
-When your big game feature is completed and tested you should issue a pull request for your code. An administrator will then pull down your code, review it and, if acceptable, merge it with the current develop branch.
-
-
-
-
+You can continue to work on your new feature in this way until you are ready for it to be pulled into the open source code.
 

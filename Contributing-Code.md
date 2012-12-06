@@ -86,7 +86,35 @@ Assuming there is a new release of Lacuna-Server-Open while you are developing y
 
     $ git checkout master
     $ git pull --ff-only pb-ls-open master
+    $ get checkout my-new-feature
     $ git rebase master.
 
 You can continue to work on your new feature in this way until you are ready for it to be pulled into the open source code.
+
+I should repeat the warning. Doing a 'rebase' will rewrite the history of your code. It goes something like this.
+
+    A---B---E                master
+         \
+          C---D---F          my-new-feature
+
+This might represent your repository immediately after you have done a 'get checkout master'. Your local changes **C**, **D** and **F** on the 'my-new-feature' branch and the change **E** which was pulled down from the open-source repository.
+
+After you do the rebase command your repository will look like.
+
+    A---B---E                master
+             \
+              C'--D'--F'     my-new-feature
+
+You have 'rewritten history'. Your change **C** which was originally applied to **B** will now appear as if it was applied to **E**.
+
+This is a very good way to work if you are working alone, since it keeps a linear history and in fact correcting any conflicts is easier (since any conflicts are generally in smaller chunks).
+
+**However** if you have previously pushed your my-new-feature to a public repository, and someone else has forked or cloned it, then rewriting history Is A Bad Thing, as we have already said.
+
+So, you have completed your code, you want to submit it to the open-source repository. One final thing you may be asked to do is to rebase it on the **develop** branch. This is the same process as above.
+
+    $ git checkout develop
+    $ git pull --ff-only pb-ls-open develop
+    $ git checkout my-new-feature
+    $ get rebase develop
 

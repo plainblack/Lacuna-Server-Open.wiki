@@ -7,4 +7,4 @@
 ## Pages for administrators of the repository
 
   * [git rebase rather than merge](https://github.com/plainblack/Lacuna-Server-Open/wiki/git-rebase-rather-than-merge.)
-  * [git restarting beanstalk](https://github.com/plainblack/Lacuna-Server-Open/restarting-beanstalk).
+  * [git restarting beanstalk](https://github.com/plainblack/Lacuna-Server-Open/wiki/restarting-beanstalk).

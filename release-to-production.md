@@ -16,7 +16,7 @@ This documents the new procedure for releasing code to the production servers PT
 * An administrator will then merge the changes, with a fast-forward, onto the master branch. If a fast-forward cannot be done, the pull request must be rebased.
 * This will retain a linear history on the master branch.
 
-### release to PT server
+### Standard code release to PT server
 
 * When local testing is complete, and the code is ready for release to the PT server.
 * fast-forward the **pt** branch so that it points at the head of **master**
@@ -29,7 +29,7 @@ $ cd bin
 $ ./restart_starman.sh
 ```
 
-### release of config changes in Lacuna-Server private repository
+### Release of private data from Lacuna-Server repository
 
 * Commit changes to **master** branch of the Lacuna-Server repository
 * fast-forward the **pt** branch to point to the head of **master**

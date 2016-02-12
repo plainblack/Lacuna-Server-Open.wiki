@@ -40,3 +40,7 @@ $ git pull origin pt
 $ cd /data/Lacuna-Server/bin
 $ ./restart_starman.sh
 ```
+
+### Release to production US1
+
+**TO BE DEFINED** (The first time we have to make a us1 release)

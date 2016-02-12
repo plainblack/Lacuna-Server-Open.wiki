@@ -7,8 +7,8 @@
 ## Pages for administrators of the repository
 
   * [git rebase rather than merge](https://github.com/plainblack/Lacuna-Server-Open/wiki/git-rebase-rather-than-merge)
-  * [git restarting beanstalk](https://github.com/plainblack/Lacuna-Server-Open/wiki/restarting-beanstalk).
-  * [git release to production](https://github.com/plainblack/Lacuna-Server-Open/wiki/release-to-production).
+  * [restarting beanstalk](https://github.com/plainblack/Lacuna-Server-Open/wiki/restarting-beanstalk).
+  * [release to production](https://github.com/plainblack/Lacuna-Server-Open/wiki/release-to-production).
 
 ## If we did a Lacuna Expanse re-boot, what features would we like to see in the new version.
 

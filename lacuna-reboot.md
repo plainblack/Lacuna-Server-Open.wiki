@@ -12,6 +12,7 @@ There is a risk of second system syndrome where we add more features and fail to
 * [Fleet Action](https://github.com/plainblack/Lacuna-Server-Open/wiki/Fleet-Action)
 * [Official Client](https://github.com/plainblack/Lacuna-Server-Open/wiki/Official-Client)
 * [Phase over to new server](https://github.com/plainblack/Lacuna-Server-Open/wiki/Reboot-Phase-Over)
+* [Resource Balancing on Reboot](https://github.com/plainblack/Lacuna-Server-Open/wiki/Resource-Balancing-on-reboot)
 
 
 

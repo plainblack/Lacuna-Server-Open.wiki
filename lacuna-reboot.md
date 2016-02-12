@@ -5,13 +5,13 @@
 There is a risk of second system syndrome where we add more features and fail to deliver so treat this as a wish-list of possible ideas. Some of the ideas are only going to be possible with a reboot (e.g. rebalance Essentia, plans etc.) and would be difficult to implement later so these should have priority. Other ideas may be possible to be implemented later.
 
 ## Links to other ideas pages
-* [Zone Reorganisation](https://github.com/plainblack/Lacuna-Server/wiki/Zone-Reorganization-Ideas)
-* [Admin Thoughts](https://github.com/plainblack/Lacuna-Server/wiki/Admin-Thoughts)
-* [Essentia Sink](https://github.com/plainblack/Lacuna-Server/wiki/Sink-for-Essentia)
-* [Server Code Revamp](https://github.com/plainblack/Lacuna-Server/wiki/Server-Code-Revamp)
-* [Fleet Action](https://github.com/plainblack/Lacuna-Server/wiki/Fleet-Action)
-* [Official Client](https://github.com/plainblack/Lacuna-Server/wiki/Official-Client)
-* [Phase over to new server](https://github.com/plainblack/Lacuna-Server/wiki/Reboot-Phase-Over)
+* [Zone Reorganisation](https://github.com/plainblack/Lacuna-Server-Open/wiki/Zone-Reorganization-Ideas)
+* [Admin Thoughts](https://github.com/plainblack/Lacuna-Server-Open/wiki/Admin-Thoughts)
+* [Essentia Sink](https://github.com/plainblack/Lacuna-Server-Open/wiki/Sink-for-Essentia)
+* [Server Code Revamp](https://github.com/plainblack/Lacuna-Server-Open/wiki/Server-Code-Revamp)
+* [Fleet Action](https://github.com/plainblack/Lacuna-Server-Open/wiki/Fleet-Action)
+* [Official Client](https://github.com/plainblack/Lacuna-Server-Open/wiki/Official-Client)
+* [Phase over to new server](https://github.com/plainblack/Lacuna-Server-Open/wiki/Reboot-Phase-Over)
 
 ## Main points
 

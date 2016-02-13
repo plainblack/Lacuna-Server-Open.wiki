@@ -15,5 +15,8 @@ There is a risk of second system syndrome where we add more features and fail to
 * [Resource Balancing on Reboot](https://github.com/plainblack/Lacuna-Server-Open/wiki/Resource-Balancing-on-reboot)
 * [Star and Resource Distribution](https://github.com/plainblack/Lacuna-Server-Open/wiki/Star-Resource-Distribution)
 
+### Miscellaneous 
+
+* Ensure that empire names in Lacuna-1 cannot be chosen in Lacuna-2 except by their existing owners.
 
 

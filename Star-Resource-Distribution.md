@@ -10,7 +10,7 @@ The clusters and voids will make attack and defence strategy a little more inter
 
 Also, the planet types will be selected so that they have ore distributions that give areas which are rich in a particular ore, or sparce. The following two maps show the distribution of two ores, gold and trona, but all ores will be randomly distributed in a similar manner.
 
-<img src="http://s1060.photobucket.com/user/Iain_C_Docherty/media/gold_map_zpszcaiajkx.png.html">
+<img src="http://s1060.photobucket.com/albums/t454/Iain_C_Docherty/gold_map_zpszcaiajkx.png.html">
 <img src="http://s1060.photobucket.com/user/Iain_C_Docherty/media/trona_map_zpsj7zjv5vl.png.html">
 
 Very few, if any, regions will be right in all ore types. Again this will encourage trade between different areas of the expanse.

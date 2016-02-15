@@ -1,5 +1,38 @@
 ### Release code to production.
 
+The code for Lacuna Expanse now resides in three repositories.
+* (Lacuna-Web-Client)[https://github.com/plainblack/Lacuna-Web-Client] The client code, javascript.
+* (Lacuna-Server-Open)[https://github.com/plainblack/Lacuna-Server-Open] The server code, Perl.
+* (Lacuna-Server)[https://github.com/plainblack/Lacuna-Server] The private server code, Perl and bash scripts.
+
+Only the *Lacuna-Server* code is private because this contains sensitive details, like certificates and configuration files. The others are available for public view (and pull requests).
+
+Each of the three repositories can be release separately and independently (although there may be times when changes to (say) the Client require a simultaneous release of the Server).
+
+Only game administrators (currently Norway and Icydee) have commit privileges to the plainblack repository. Other developers can clone the plainblack repository and track these branches and provide pull requests [TODO Link to developers wiki page]
+
+#### Releasing Server code.
+
+The following instructions are for game administrators.
+
+The *Lacuna-Server-Open* git repository contains three eternal branches.
+* *master* is the on-going bleeding edge code. 
+* *pt* is used as a mutable tag, that is, it is always fast-forwarded along the master branch and shows the current code released to the PT Server.
+* *us1* is also a mutable tag and shows the current code released to the US1 Server.
+
+When code is ready for deployment to the PT server (following *extensive* testing on developers own machines) the *pt* branch of *Lacuna-Server-Open* should be fast forwarded to *master*
+```
+$ git checkout master
+$ git pull plainblack master
+$ git checkout pt
+$ git merge --ff-only master
+$ git push plainblack pt
+```
+
+
+
+
+
 This documents the new procedure for releasing code to the production servers PT and US1.
 
 **Note** the following.

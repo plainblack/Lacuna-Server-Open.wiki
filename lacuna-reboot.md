@@ -19,5 +19,6 @@ There is a risk of second system syndrome where we add more features and fail to
 ### Miscellaneous 
 
 * Ensure that empire names in Lacuna-1 cannot be chosen in Lacuna-2 except by their existing owners.
+* Images that may be useful in end-of-days (https://www.dropbox.com/sh/a08uw6pqqpszkh6/AACweBTQ5ztl2OgivN8SzPbha?dl=0)
 
 

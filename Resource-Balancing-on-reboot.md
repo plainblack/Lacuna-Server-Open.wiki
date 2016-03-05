@@ -21,3 +21,6 @@ Tier II buildings:
 * Still the same slow upgrades.
 * Better resource production.
 * Steeper resource boost per level.
+
+Ore Distribution:
+* Ores will be scarce in some areas. Do we want to allow transmutation (at cost) to convert ore types?

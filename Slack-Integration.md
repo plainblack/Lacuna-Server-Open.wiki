@@ -8,3 +8,4 @@ Slack has a very slick messaging interface and API. Investigate if we can build 
 
 Useful links
   * [Hacking Slack](https://levels.io/slack-typeform-auto-invite-sign-ups/)
+  * [Demo app in Node](https://github.com/outsideris/slack-invite-automation)

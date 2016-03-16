@@ -22,5 +22,6 @@ There is a risk of second system syndrome where we add more features and fail to
 * Ensure that empire names in Lacuna-1 cannot be chosen in Lacuna-2 except by their existing owners.
 * Images that may be useful in end-of-days (https://www.dropbox.com/sh/a08uw6pqqpszkh6/AACweBTQ5ztl2OgivN8SzPbha?dl=0)
 * It should be able to flip a captitol, AI or Player. like when a fissure explodes on the captitol, the player 'escapes' to a new planet to start again.
+* Introduce the concept that a planet has limited resources. Once mined out production drops significantly. Colony need then to relocate or to supply chain from elsewhere.
 
 

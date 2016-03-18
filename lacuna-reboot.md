@@ -23,5 +23,8 @@ There is a risk of second system syndrome where we add more features and fail to
 * Images that may be useful in end-of-days (https://www.dropbox.com/sh/a08uw6pqqpszkh6/AACweBTQ5ztl2OgivN8SzPbha?dl=0)
 * It should be able to flip a captitol, AI or Player. like when a fissure explodes on the captitol, the player 'escapes' to a new planet to start again.
 * Introduce the concept that a planet has limited resources. Once mined out production drops significantly. Colony need then to relocate or to supply chain from elsewhere. This is modeled here https://www.boundless.com/biology/textbooks/boundless-biology-textbook/population-and-community-ecology-45/environmental-limits-to-population-growth-251/logistic-population-growth-930-12186/
+* Incentives for existing players to move to new server
+  * Medals for 'long service'
+  * Increased base affinity points over the standard 45 based on length of service.
 
 

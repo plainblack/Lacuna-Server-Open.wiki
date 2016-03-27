@@ -30,4 +30,10 @@ There is a risk of second system syndrome where we add more features and fail to
   * Medals for 'long service'
   * Increased base affinity points over the standard 45 based on length of service.
 
+### Performance
 
+There are some changes we can make on efficiency to make the code more responsive.
+
+* Only send status/empire/body blocks on request, or if there is a change
+* Instead of sending all data, just send changes for the above.
+* Farm off changes to body (updates) out of web request into a scheduled job.
